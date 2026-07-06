@@ -1,0 +1,20 @@
+# Recherche sémantique
+sentence-transformers>=2.7.0
+faiss-cpu>=1.8.0
+
+# LLM local (flan-t5)
+transformers>=4.40.0
+torch>=2.2.0
+
+# LangChain (orchestration)
+langchain-core>=0.2.0
+
+# LangChain (orchestration LCEL : PromptTemplate, RunnablePassthrough, chain)
+langchain-core>=0.2.0
+
+# Groq API (optionnel - meilleure qualité, gratuit)
+# pip install groq   +   export GROQ_API_KEY=gsk_...
+# groq>=0.5.0
+
+# Utilitaires
+numpy>=1.26.0

@@ -1,0 +1,41 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+
+venv/
+env/
+.venv/
+.env
+
+# Modèles HuggingFace (cache local, trop lourds)
+models/
+.cache/
+huggingface/
+*.bin
+*.pt
+*.pth
+*.safetensors
+
+# FAISS index (régénérable)
+index/
+*.index
+*.pkl
+
+# Données générées
+data/catalog.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Clé API (ne jamais commiter)
+.env
+*.env
